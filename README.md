@@ -1,58 +1,69 @@
-Project Status: In Progress
+# UrbanPlate — Food Delivery Web Application
 
-### Project Description
+## Project Overview
 
-UrbanPlate is a personal learning project built to practice creating a restaurant food-ordering application. I started this project to apply and sharpen the web development skills that I have taught myself during a multi-year medical recovery. My goal is to build standard food delivery features using vanilla front-end technologies and React, without heavily relying on third-party libraries.
+UrbanPlate is an independently developed food delivery web application designed to replicate features found in online food ordering platforms.
 
-Currently, the project features a separated component architecture with a working authentication system. The project includes a food ordering menu that retrieves and displays food items from a database, as well as a profile settings page that allows users to update their account information. It also includes a functional cart system where users can add food items to their cart. Supabase, a Backend-as-a-Service (BaaS) platform, is currently used as the database to store and manage the application’s data. In the future, I hope to expand the project into a full-stack application by building a dedicated backend logic system from scratch.
+The project was created during an extended period of medical leave to further develop front-end development skills through self-directed learning and hands-on experience.
 
-### Current Features
+Built primarily with React and integrated with Supabase, UrbanPlate includes standard features such as account management, dynamic checkout, and order history.
 
-- Developed custom front-end pages using React and CSS
-- Implemented a functional authentication and account management system
-- Built a food ordering menu that retrieves and displays food items from a database
-- Implemented a functional cart system for adding food items to the cart
-- Integrated the application with Supabase, a Backend-as-a-Service (BaaS) platform
-- Utilized React Router for seamless navigation between pages
+## Key Features
 
-### Upcoming Features
+### User Authentication
+- User registration, login, and sign-out functionality.
+- Authentication validation and user feedback.
 
-- Add functionality to remove items from the cart
-- Implement a checkout system that allows users to select their delivery address and preferred payment method
-- Develop an order history page where users can view their previous orders and order the same items again if they wish
+### Food Menu and Shopping Cart
+- Dynamic food menu that retrieves and display product information from Supabase.
+- Individual product pages displaying additional information about the product 
+- Functionality to add, remove, and update product quantity
+- Automatically updated cart quantities and pricing.
 
-### Technologies Used
+### Delivery Preferences and Scheduling
+- Retrieve and display all previously saved delivery addresses.
+- Automatically populate the delivery address field with the address marked as default.
+- Allow users to select or change their preferred delivery date and time.
+- Dynamically display delivery date and time options based on the current date and time.
+- Prevent users from confirming delivery times that fall outside the store's operating hours, with a closing time of 5:00 PM.
 
-- Frontend Core: React, JavaSctipt, HTML5, CSS3+
-- Navigation: React Router
-- Icons: FontAwesome Icons
-- Data Transfers: Axios
-- Database Server: Supabase (BAAS)
+### Dynamic Checkout
+- Display an order summary with product details, pricing, quantities, and item removal functionality
+- Dynamically calculate and display the payment summary, showing delivery fees, discounts, packaging fees, and the total amount.
+- Retrieve and display all previously saved payment methods.
+- Disable payment options when the shopping cart is empty.
 
+### Profile Management
+- Update personal account information and passwords.
+- Manage saved delivery addresses and payment cards.
 
-### Installation & Setup
+### Order History
+- Display a list of previous orders, with each order card showing the order date and time, items ordered, item quantities, and prices.
+- Allow users to reorder a previous order, adding all items from the selected order back to the shopping cart.
+- Simulate order progress by automatically updating order statuses from "Preparing" to "Delivering" and "Delivered" over time.
 
-Follow these steps to run the development environment locally:
+### Error Handling and User Feedback
+- Form validation and error messages for supported authentication and account operations.
+- Confirmation dialogs and success or error notifications for relevant user actions.
 
-1. Clone the repository to your local machine:
+### Supabase Integration
+- Integrate Supabase to store, retrieve, and manage application data
 
-   git clone https://github.com/Liyu104000/react-food-delivery-   app.git
+## Technologies Used
+ Front-end: React, JavaScript, HTML5, CSS3 |
+ Backend-as-a-Service: Supabase
+ Routing: React Router 
+ Development tooling: Vite, npm 
 
-2. Navigate into the project root directory:
+## Libraries Used
+ HTTP requests: Axios 
+ Date and time: Day.js 
+ Dialogs and notifications:  SweetAlert2 
+ Icons:  Font Awesome 
 
-   cd react-food-delivery-app
+## Project Demonstration
 
-3. Install all the project's dependency packages:
+A recorded walkthrough demonstrating the application's main features and user interactions.
 
-   npm install
-
-4. Boot up the local development server:
-
-   npm run dev
-
-
-
-
-
-
+https://youtu.be/odUi4GpYveQ
 
